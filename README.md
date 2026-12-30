@@ -25,6 +25,8 @@ Color`; the MouseMove handler uses `System.Drawing.Point`/`Rectangle` and writes
 
 ➡️ WPF version: [wpf-chart-nexrad-radar-reflectivity-proessentials](https://github.com/GigasoftInc/wpf-chart-nexrad-radar-reflectivity-proessentials)
 
+- [React 3D weather radar](https://github.com/GigasoftInc/react-nexrad-3d-weather-radar-viewer-proessentials), live in the browser, with storms in 3D
+
 ## Data Files
 `radar_background.png` is included. `sweep_ref_800x450.bin` (~1.4 MB) is **not**
 included — place it in the project root (or regenerate from the included
